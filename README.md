@@ -1,84 +1,52 @@
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
 
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=210&section=header&text=Ramazan%20Efe&fontSize=56&fontColor=e6edf3&fontAlignY=38&desc=refe33d%20%E2%80%A2%20yeni%20bir%20%C5%9Feyler%20kurcal%C4%B1yorum&descSize=18&descColor=3fb950&descAlignY=62&animation=fadeIn" alt="Ramazan Efe Banner" />
+&lt;!-- Header Banner --&gt;
+&lt;img width=&quot;100%&quot; src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1f6feb,100:0d1117&amp;height=200&amp;section=header&amp;text=Ramazan%20Efe&amp;fontSize=54&amp;fontColor=e6edf3&amp;fontAlignY=38&amp;desc=refe33d%20%E2%80%A2%20yeni%20bir%20%C5%9Feyler%20kurcal%C4%B1yorum&amp;descSize=18&amp;descAlignY=62&amp;animation=fadeIn&quot; alt=&quot;Ramazan Efe&quot; /&gt;
 
-<!-- Typing Animation -->
-<a href="https://www.refe33d.space">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Sistemler+%E2%80%A2+Web+Uygulamalar%C4%B1+%E2%80%A2+Deneysel+Projeler;Python+%E2%80%A2+JavaScript+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;voidmc+%E2%80%A2+needit+%E2%80%A2+infinitycrack+%E2%80%A2+hchat" alt="Typing SVG" />
-</a>
+&lt;!-- Typing Animation --&gt;
+&lt;p align=&quot;center&quot;&gt;&lt;a href=&quot;https://www.refe33d.space&quot;&gt;&lt;img src=&quot;https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Sistemler+%E2%80%A2+Web+Uygulamalar%C4%B1+%E2%80%A2+Deneysel+Projeler;Python+%E2%80%A2+JavaScript+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;voidmc+%E2%80%A2+needit+%E2%80%A2+infinitycrack+%E2%80%A2+hchat&quot; alt=&quot;Typing SVG&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 
-<!-- Social & Contact Badges -->
-<p align="center">
-<a href="https://www.refe33d.space">
-<img src="https://img.shields.io/badge/refe33d.space-0d1117?style=for-the-badge&logo=vercel&logoColor=3fb950" alt="Web Sitesi" />
-</a>
-<a href="https://www.google.com/search?q=https://instagram.com/refe33d">
-<img src="https://img.shields.io/badge/Instagram-@refe33d-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
-</a>
-<a href="mailto:me@refe33d.space">
-<img src="https://img.shields.io/badge/E--posta-me@refe33d.space-0d1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="E-posta" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=Refedev&label=Profil+G%C3%B6r%C3%BCnt%C3%BClenme&color=238636&style=for-the-badge" alt="Profil Görüntülenme" />
-</p>
+&lt;!-- Social &amp; Contact Badges --&gt;
+&lt;p align=&quot;center&quot;&gt;&lt;a href=&quot;https://www.refe33d.space&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Web-refe33d.space-238636?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;labelColor=161b22&quot; alt=&quot;Web Sitesi&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://www.google.com/search?q=https://instagram.com/refe33d&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Instagram-@refe33d-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white&amp;labelColor=161b22&quot; alt=&quot;Instagram&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;mailto:me@refe33d.space&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/E--posta-me@refe33d.space-1f6feb?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=161b22&quot; alt=&quot;E-posta&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;https://komarev.com/ghpvc/?username=Refedev&amp;label=G%C3%B6r%C3%BCnt%C3%BClenme&amp;color=238636&amp;style=for-the-badge&quot; alt=&quot;Profil Görüntülenme&quot; /&gt;&lt;/p&gt;
 
-</div>
+&lt;/div&gt;
+
+---
 
 ### İlgi Alanları
 
-| Alan | Odak & Örnekler | 
-| ----- | ----- | 
-| **Sunucu & Sistem Geliştirme** | Sıfırdan sunucu yazılımları ve düşük seviyeli denemeler (`voidmc`, `Exserver`) | 
-| **Web & Sosyal Platformlar** | Gerçek zamanlı sohbet ve topluluk uygulamaları (`needit`, `hchat`, `dchat`) | 
-| **Oyun & İnteraktif Deneyler** | Tarayıcı tabanlı remake projeleri, terminal arayüzleri, `Canvas & Audio` | 
-| **AI & Araçlar** | Çoklu ajan sistemleri ve pratik Python araçları (`ai-agent-office`, `okulpano`) | 
+| Alan | Odak & Örnekler |
+| :--- | :--- |
+| **Sunucu & Sistem Geliştirme** | Sıfırdan sunucu yazılımları ve düşük seviyeli denemeler (`voidmc`, `Exserver`) |
+| **Web & Sosyal Platformlar** | Gerçek zamanlı sohbet ve topluluk uygulamaları (`needit`, `hchat`, `dchat`) |
+| **Oyun & İnteraktif Deneyler** | Tarayıcı tabanlı remake projeleri, terminal arayüzleri, `Canvas & Audio` |
+| **AI & Araçlar** | Çoklu ajan sistemleri ve pratik Python araçları (`ai-agent-office`, `okulpano`) |
+
+---
 
 ### Yetkinlikler & Araçlar
 
-<div align="center">
+&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;https://skillicons.dev/icons?i=py,js,ts,html,css,nodejs,git,github&amp;theme=dark&quot; alt=&quot;Python, JavaScript, TypeScript, HTML, CSS, Node.js, Git, GitHub&quot; /&gt;&lt;/p&gt;
 
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=py,js,ts,html,css,nodejs,git,github&theme=dark" alt="Python, JavaScript, TypeScript, HTML, CSS, Node.js, Git, GitHub" />
-</a>
+&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/HTML5_Canvas-161b22?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26&quot; alt=&quot;HTML5 Canvas&quot; /&gt; &lt;img src=&quot;https://img.shields.io/badge/Web_Audio_API-161b22?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E&quot; alt=&quot;Web Audio API&quot; /&gt; &lt;img src=&quot;https://img.shields.io/badge/Sistem_ve_Sunucu-161b22?style=for-the-badge&amp;logo=linux&amp;logoColor=FCC624&quot; alt=&quot;Sistem ve Sunucu&quot; /&gt; &lt;img src=&quot;https://img.shields.io/badge/Terminal_UI-161b22?style=for-the-badge&amp;logo=gnubash&amp;logoColor=3fb950&quot; alt=&quot;Terminal UI&quot; /&gt;&lt;/p&gt;
 
-<img src="https://img.shields.io/badge/HTML5_Canvas-0d1117?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5 Canvas" />
-<img src="https://img.shields.io/badge/Web_Audio_API-0d1117?style=flat-square&logo=webaudio&logoColor=3fb950" alt="Web Audio API" />
-<img src="https://img.shields.io/badge/Sistem\_%26_Sunucu-0d1117?style=flat-square&logo=linux&logoColor=FCC624" alt="Sistem ve Sunucu" />
-<img src="https://img.shields.io/badge/Terminal_UI-0d1117?style=flat-square&logo=gnubash&logoColor=58A6FF" alt="Terminal UI" />
-
-</div>
+---
 
 ### Öne Çıkan Projeler
 
-<div align="center">
+&lt;p align=&quot;center&quot;&gt;&lt;a href=&quot;https://www.google.com/search?q=https://github.com/Refedev/voidmc&quot;&gt;&lt;img src=&quot;https://github-stats-extended.vercel.app/api/pin/?username=Refedev&amp;repo=voidmc&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=58a6ff&amp;icon_color=3fb950&amp;text_color=c9d1d9&quot; alt=&quot;voidmc&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://www.google.com/search?q=https://github.com/Refedev/needit&quot;&gt;&lt;img src=&quot;https://github-stats-extended.vercel.app/api/pin/?username=Refedev&amp;repo=needit&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=58a6ff&amp;icon_color=3fb950&amp;text_color=c9d1d9&quot; alt=&quot;needit&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 
-<a href="https://www.google.com/search?q=https://github.com/Refedev/voidmc">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Refedev&repo=voidmc&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="voidmc" />
-</a>
-<a href="https://www.google.com/search?q=https://github.com/Refedev/needit">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Refedev&repo=needit&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="needit" />
-</a>
-<a href="https://www.google.com/search?q=https://github.com/Refedev/infinitycrack">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Refedev&repo=infinitycrack&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="infinitycrack" />
-</a>
-<a href="https://www.google.com/search?q=https://github.com/Refedev/hchat">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Refedev&repo=hchat&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="hchat" />
-</a>
+&lt;p align=&quot;center&quot;&gt;&lt;a href=&quot;https://www.google.com/search?q=https://github.com/Refedev/infinitycrack&quot;&gt;&lt;img src=&quot;https://github-stats-extended.vercel.app/api/pin/?username=Refedev&amp;repo=infinitycrack&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=58a6ff&amp;icon_color=3fb950&amp;text_color=c9d1d9&quot; alt=&quot;infinitycrack&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://www.google.com/search?q=https://github.com/Refedev/hchat&quot;&gt;&lt;img src=&quot;https://github-stats-extended.vercel.app/api/pin/?username=Refedev&amp;repo=hchat&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=58a6ff&amp;icon_color=3fb950&amp;text_color=c9d1d9&quot; alt=&quot;hchat&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 
-</div>
+---
 
 ### GitHub İstatistikleri
 
-<div align="center">
+&lt;p align=&quot;center&quot;&gt;&lt;img height=&quot;175em&quot; src=&quot;https://github-stats-extended.vercel.app/api?username=Refedev&amp;show_icons=true&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=58a6ff&amp;icon_color=3fb950&amp;text_color=c9d1d9&amp;locale=tr&quot; alt=&quot;Refedev GitHub İstatistikleri&quot; /&gt; &lt;img height=&quot;175em&quot; src=&quot;https://github-stats-extended.vercel.app/api/top-langs/?username=Refedev&amp;layout=compact&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;locale=tr&quot; alt=&quot;En Çok Kullanılan Diller&quot; /&gt;&lt;/p&gt;
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=Refedev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&locale=tr" alt="Refedev GitHub İstatistikleri" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Refedev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&locale=tr" alt="En Çok Kullanılan Diller" />
+&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;https://streak-stats.demolab.com?user=Refedev&amp;background=161b22&amp;border=30363d&amp;ring=3fb950&amp;fire=58a6ff&amp;currStreakLabel=58a6ff&amp;sideLabels=c9d1d9&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;dates=8b949e&amp;locale=tr&quot; alt=&quot;GitHub Streak&quot; /&gt;&lt;/p&gt;
 
-<img src="https://streak-stats.demolab.com?user=Refedev&theme=tokyonight&hide_border=true&background=0d1117&ring=3fb950&fire=58a6ff&currStreakLabel=58a6ff&locale=tr" alt="GitHub Streak" />
+&lt;p align=&quot;center&quot;&gt;&lt;img width=&quot;100%&quot; src=&quot;https://github-readme-activity-graph.vercel.app/graph?username=Refedev&amp;bg_color=161b22&amp;color=c9d1d9&amp;line=3fb950&amp;point=58a6ff&amp;area=true&amp;hide_border=false&amp;custom_title=Katk%C4%B1%20Grafi%C4%9Fi&quot; alt=&quot;Katkı Grafiği&quot; /&gt;&lt;/p&gt;
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Refedev&theme=tokyo-night&bg_color=0d1117&color=c9d1d9&line=3fb950&point=58a6ff&area=true&hide_border=true" alt="Katkı Grafiği" />
-
-<!-- Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=100&section=footer" alt="Footer" />
-
-</div>
+&lt;!-- Footer Wave --&gt;
+&lt;img width=&quot;100%&quot; src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1f6feb,100:0d1117&amp;height=100&amp;section=footer&quot; alt=&quot;Footer&quot; /&gt;
